@@ -1,0 +1,111 @@
+{
+ "schema_version": "1.9.2",
+ "id": "CLEANSTART-2026-XQ30643",
+ "upstream": [
+  "CVE-2026-59639"
+ ],
+ "summary": "Security fix for CVE-2026-59639 applied in: elasticsearch 9.1.10-r1",
+ "details": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r1, 9.2.8-r3, 9.3.8-r1, 9.4.4-r4",
+ "affected": [
+  {
+   "package": {
+    "name": "elasticsearch",
+    "ecosystem": "CleanStart",
+    "purl": "pkg:apk/cleanstart/elasticsearch"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "9.1.10-r1"
+      }
+     ]
+    },
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "9.2.8-r3"
+      }
+     ]
+    },
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "9.3.8-r1"
+      }
+     ]
+    },
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "9.4.4-r4"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "status": "fixed",
+    "derivation": "shipped elasticsearch is covered by the aports secdb union (main/community/triam); fixed at 9.1.10-r1, 9.2.8-r3, 9.3.8-r1, 9.4.4-r4",
+    "shipped_version": null,
+    "severity": null,
+    "source": "aports-secdb",
+    "branch_split": true,
+    "component_location": {
+     "paths": [],
+     "source": null,
+     "reason": "carried from the aports secdb union, not a scan finding"
+    },
+    "provenance": {
+     "determined_by": "scan",
+     "generated_via": "aports-secdb",
+     "index_sha256": null,
+     "is_public_surface": null,
+     "unsupplied": {
+      "index_sha256": "not supplied: the generator receives secfixes, not the APKINDEX the determination was made against; the caller must pass it",
+      "is_public_surface": "not supplied: a property of the IMAGE (is it published?), which the generator never sees"
+     }
+    }
+   }
+  }
+ ],
+ "database_specific": {
+  "cleanstart_status": "fixed",
+  "generated_by": "legacy-secdb-to-osv.py",
+  "generated_via": "aports-secdb",
+  "severity_status": "not_assigned"
+ },
+ "modified": "2026-12-17T13:35:28Z",
+ "published": "2026-12-17T13:35:28Z",
+ "references": [
+  {
+   "type": "ADVISORY",
+   "url": "https://github.com/cleanstart-dev/cleanstart-security-advisories/tree/main/advisories/2026/CLEANSTART-2026-XQ30643.json"
+  },
+  {
+   "type": "WEB",
+   "url": "https://osv.dev/vulnerability/CVE-2026-59639"
+  },
+  {
+   "type": "WEB",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59639"
+  }
+ ],
+ "related": [],
+ "credits": []
+}
